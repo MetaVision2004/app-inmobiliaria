@@ -1,0 +1,29 @@
+[
+    {
+        "id": 1,
+        "fecha_compra": "2024-06-01",
+        "valor_total": 250000000,
+        "saldo_pendiente": 50000000,
+        "usuario_id": 1,
+        "lote_id": 1,
+        "id_tipo": 1
+    },
+    {
+        "id": 2,
+        "fecha_compra": "2024-06-15",
+        "valor_total": 300000000,
+        "saldo_pendiente": 150000000,
+        "usuario_id": 2,
+        "lote_id": 2,
+        "id_tipo": 2
+    },
+    {
+        "id": 3,
+        "fecha_compra": "2024-06-20",
+        "valor_total": 200000000,
+        "saldo_pendiente": 0,
+        "usuario_id": 3,
+        "lote_id": 3,
+        "id_tipo": 1
+    }
+]

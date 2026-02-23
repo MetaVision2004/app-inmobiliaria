@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "monto": 5000000,
+        "fecha_pago": "2024-06-10",
+        "comprobante": "https://example.com/comprobante1.jpg",
+        "compra_id": 1
+    },
+    {
+        "id": 2,
+        "monto": 10000000,
+        "fecha_pago": "2024-06-20",
+        "comprobante": "https://example.com/comprobante2.jpg",
+        "compra_id": 2
+    },
+    {
+        "id": 3,
+        "monto": 20000000,
+        "fecha_pago": "2024-06-25",
+        "comprobante": "https://example.com/comprobante3.jpg",
+        "compra_id": 1
+    }
+]

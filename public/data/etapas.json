@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "nombre_etapa": "Etapa 1",
+        "descripcion": "Descripción de la etapa 1"
+    },
+    {
+        "id": 2,
+        "nombre_etapa": "Etapa 2",
+        "descripcion": "Descripción de la etapa 2"
+    },
+    {
+        "id": 3,
+        "nombre_etapa": "Etapa 3",
+        "descripcion": "Descripción de la etapa 3"
+    }
+]

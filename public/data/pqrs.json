@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "usuario_id": 1,
+        "tipo": "Reclamo",
+        "asunto": "Casa en mal estado",
+        "descripcion": "La casa que alquilo tiene problemas de humedad y el propietario no hace nada para solucionarlo.",
+        "respuesta": "Estamos trabajando para resolver el problema lo antes posible. Nos disculpamos por las molestias."
+    },
+    {
+        "id": 2,
+        "usuario_id": 2,
+        "tipo": "Petición",
+        "asunto": "Mejoras en el servicio de mantenimiento",
+        "descripcion": "Sería ideal que el servicio de mantenimiento sea más rápido y eficiente para resolver los problemas en las propiedades.",
+        "respuesta": "Agradecemos su sugerencia. Estamos evaluando opciones para mejorar nuestro servicio de mantenimiento."
+    },
+    {
+        "id": 3,
+        "usuario_id": 3,
+        "tipo": "Queja",
+        "asunto": "Falta de comunicación del propietario",
+        "descripcion": "El propietario no responde a mis mensajes ni llamadas cuando tengo problemas con la propiedad.",
+        "respuesta": "Lamentamos la falta de comunicación. Estamos tomando medidas para mejorar la comunicación entre propietarios e inquilinos."
+    }
+]

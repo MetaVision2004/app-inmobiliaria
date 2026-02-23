@@ -1,0 +1,29 @@
+[
+    {
+        "id": 1,
+        "numero_lote": "Lote 1",
+        "area_m2": 500,
+        "precio": 100000,
+        "estado": "Disponible",
+        "estapa_id": 1,
+        "usuario_id": 1
+    },
+    {
+        "id": 2,
+        "numero_lote": "Lote 2",
+        "area_m2": 600,
+        "precio": 120000,
+        "estado": "Vendido",
+        "estapa_id": 1,
+        "usuario_id": 2
+    },
+    {
+        "id": 3,
+        "numero_lote": "Lote 3",
+        "area_m2": 550,
+        "precio": 110000,
+        "estado": "Reservado",
+        "estapa_id": 2,
+        "usuario_id": 3
+    }
+]

@@ -1,0 +1,22 @@
+[
+    {
+        "id_tipo": 1,
+        "nombre": "Casa",
+        "descripcion": "Vivienda unifamiliar independiente, generalmente con jardín y espacio para estacionamiento.",
+        "area_construida": 120,
+        "habitaciones": 3,
+        "banos": 2,
+        "precio_base": 250000000,
+        "image_url": "https://en.pimg.jp/118/640/165/1/118640165.jpg"
+    },
+    {
+        "id_tipo": 2,
+        "nombre": "Apartamento",
+        "descripcion": "Vivienda ubicada en un edificio, con acceso compartido a áreas comunes y servicios.",
+        "area_construida": 80,
+        "habitaciones": 2,
+        "banos": 1,
+        "precio_base": 200000000,
+        "image_url": "https://en.pimg.jp/118/640/165/1/118640165.jpg"
+    }
+]

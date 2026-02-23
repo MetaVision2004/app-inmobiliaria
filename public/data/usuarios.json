@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "nombre_usuario": "johndoe",
+        "correo": "johndoe@example.com",
+        "password": "hashed_password_1",
+        "rol_id": 1,
+        "fecha_registro": "2024-01-15"
+    },
+    {
+        "id": 2,
+        "nombre_usuario": "janedoe",
+        "correo": "janedoe@example.com",
+        "password": "hashed_password_2",
+        "rol_id": 2,
+        "fecha_registro": "2024-01-20"
+    },
+    {
+        "id": 3,
+        "nombre_usuario": "adminuser",
+        "correo": "janedoe@example.com",
+        "password": "hashed_password_3",
+        "rol_id": 3,
+        "fecha_registro": "2024-01-25"
+    }
+]
