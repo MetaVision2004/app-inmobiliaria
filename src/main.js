@@ -25,6 +25,27 @@ function initNavbar() {
 }
 
 // ============================================
+// HERO GALLERY FUNCTIONALITY
+// ============================================
+
+function initHeroGallery() {
+    const mainImage = document.getElementById('heroMainImage');
+    const thumbs = document.querySelectorAll('[data-hero-image]');
+
+    if (!mainImage || thumbs.length === 0) return;
+
+    thumbs.forEach(thumb => {
+        thumb.addEventListener('click', () => {
+            const nextSrc = thumb.getAttribute('data-hero-image');
+            if (!nextSrc) return;
+            mainImage.src = nextSrc;
+            thumbs.forEach(item => item.classList.remove('is-active'));
+            thumb.classList.add('is-active');
+        });
+    });
+}
+
+// ============================================
 // ETAPAS FUNCTIONALITY
 // ============================================
 
@@ -65,5 +86,6 @@ async function cargarEtapas() {
 document.addEventListener('DOMContentLoaded', () => {
     console.log('🚀 Aplicación inmobiliaria iniciada');
     initNavbar();
+    initHeroGallery();
     cargarEtapas();
 })
